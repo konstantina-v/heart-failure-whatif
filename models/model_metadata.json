@@ -1,0 +1,114 @@
+{
+  "model_version": "1.0.0",
+  "model_id": "46eb720239f9",
+  "trained_at_utc": "2026-12-10T15:46:40+00:00",
+  "algorithm": "Logistic regression (L2, alpha=1.0), log-transformed CPK and creatinine, standardised inputs",
+  "data_source": "UCI Machine Learning Repository, dataset 519 (Heart Failure Clinical Records), CC BY 4.0",
+  "data_file": "heart_failure_uci519.csv",
+  "data_sha256": "2524f43d9c6dc1d86d9feca3293886ab74f7f54308b89fa475e44deaef89a543",
+  "n_patients": 299,
+  "n_deaths": 96,
+  "features": [
+    "creatinine_phosphokinase",
+    "serum_creatinine",
+    "age",
+    "ejection_fraction",
+    "serum_sodium",
+    "platelets",
+    "anaemia",
+    "diabetes",
+    "high_blood_pressure",
+    "sex",
+    "smoking"
+  ],
+  "excluded_features": {
+    "time": "follow-up length; ends at death, so it leaks the outcome"
+  },
+  "feature_ranges": {
+    "creatinine_phosphokinase": [
+      23.0,
+      7861.0
+    ],
+    "serum_creatinine": [
+      0.5,
+      9.4
+    ],
+    "age": [
+      40.0,
+      95.0
+    ],
+    "ejection_fraction": [
+      14.0,
+      80.0
+    ],
+    "serum_sodium": [
+      113.0,
+      148.0
+    ],
+    "platelets": [
+      25100.0,
+      850000.0
+    ],
+    "anaemia": [
+      0.0,
+      1.0
+    ],
+    "diabetes": [
+      0.0,
+      1.0
+    ],
+    "high_blood_pressure": [
+      0.0,
+      1.0
+    ],
+    "sex": [
+      0.0,
+      1.0
+    ],
+    "smoking": [
+      0.0,
+      1.0
+    ]
+  },
+  "reference_patient_medians": {
+    "creatinine_phosphokinase": 250.0,
+    "serum_creatinine": 1.1,
+    "age": 60.0,
+    "ejection_fraction": 38.0,
+    "serum_sodium": 137.0,
+    "platelets": 262000.0,
+    "anaemia": 0.0,
+    "diabetes": 0.0,
+    "high_blood_pressure": 0.0,
+    "sex": 1.0,
+    "smoking": 0.0
+  },
+  "metrics_repeated_cv": {
+    "auc_mean": 0.761,
+    "auc_sd": 0.06,
+    "brier_mean": 0.178,
+    "brier_sd": 0.024,
+    "brier_always_predict_prevalence": 0.218,
+    "scheme": "5-fold stratified CV x 10 repeats"
+  },
+  "coefficients": {
+    "creatinine_phosphokinase": 0.2593,
+    "serum_creatinine": 0.7197,
+    "age": 0.5726,
+    "ejection_fraction": -0.7296,
+    "serum_sodium": -0.1872,
+    "platelets": -0.0676,
+    "anaemia": 0.2235,
+    "diabetes": 0.0467,
+    "high_blood_pressure": 0.2326,
+    "sex": -0.1778,
+    "smoking": 0.0757
+  },
+  "n_bootstrap_models": 200,
+  "random_seed": 42,
+  "software": {
+    "python_sklearn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}
