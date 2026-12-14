@@ -77,5 +77,3 @@ Heart Failure Clinical Records, UCI Machine Learning Repository, dataset 519, li
 Ahmad T et al. *Survival analysis of heart failure patients: a case study.* PLoS ONE 2017;12(7):e0181001.
 Chicco D, Jurman G. *BMC Med Inform Decis Mak* 2020;20:16.
 
-## About
-Built by a physiotherapist with an MSc in AI for Health, as preparation for PhD research on clinical what-if questions for healthcare digital twins.
